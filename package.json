@@ -1,5 +1,5 @@
 {
-  "name": "cursor-talk-to-figma-mcp",
+  "name": "@iflow-mcp/cursor-talk-to-figma-mcp",
   "description": "Cursor Talk to Figma MCP",
   "version": "0.2.1",
   "module": "dist/server.js",
@@ -23,6 +23,7 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
+    "@types/ws": "^8.18.1",
     "bun-types": "^1.2.5",
     "tsup": "^8.4.0",
     "typescript": "^5.0.0"

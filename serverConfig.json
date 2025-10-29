@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"cursor-talk-to-figma-mcp\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/cursor-talk-to-figma-mcp\"],\"values\":{}}}}"
+}

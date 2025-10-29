@@ -2858,7 +2858,7 @@ function connectToFigma(port: number = 3055) {
     }
   });
 
-  ws.on('error', (error) => {
+  ws.on('error', (error: Error) => {
     logger.error(`Socket error: ${error}`);
   });
 
